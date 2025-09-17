@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+
+# Environment variables (keep example)
+.env
+!.env.example
+
+# Supabase local folder (if it contains generated files/secrets)
+supabase/.temp
+supabase/.env
+supabase/functions/node_modules
+
+# Logs
+logs
+*.log
+*.log.*
+
+# TypeScript
+*.tsbuildinfo
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
